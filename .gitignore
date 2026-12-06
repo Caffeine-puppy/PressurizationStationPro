@@ -1,0 +1,16 @@
+# Visual Studio local state and build outputs
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# Local configuration and SQLite data
+Sysinfo.ini
+PressurationStationDB*
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
